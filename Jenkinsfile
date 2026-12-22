@@ -17,6 +17,7 @@ pipeline {
             steps {
                 echo "Verifying Python syntax..."
                 bat 'python -m py_compile app.py'
+              ' " C:\Users\STUDENT\AppData\Local\Programs\Python\Python313\python.exe" -m py_compile app.py'
             }
         }
 
